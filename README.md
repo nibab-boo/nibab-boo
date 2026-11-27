@@ -3,17 +3,16 @@
 
 - 🔭 I’m currently working as **Freelance Developer**
 
-- 🌱 I’m currently creating **Kanban**
+- 🌱 I’m currently **Sleeping**
 
-- 👯 I’m looking to collaborate on **Dynamism**
+- 👯 I’m looking for a **bed** 
 
-- 🤝 I’m looking for help with [Dynamism](https://dynamism.herokuapp.com/)
+- 🤝 I’m looking for help to setup my **bed**
 
-- 👨‍💻 All of my projects are available at [https://babinbohora.herokuapp.com/](https://babinbohora.herokuapp.com/)
 
-- 📝 I regularly write articles on [https://medium.com/@bohorababin1](https://medium.com/@bohorababin1)
+- 📝 I write articles when I am not **sleeping** on [https://medium.com/@bohorababin1](https://medium.com/@bohorababin1)
 
-- 📫 Reach out: <a href="mailto:bohorababin1@gmail.com?cc=&bcc=&subject=Let's work together.&body=*Do %20you have an idea or an existing project?%0D%0A>%0D%0A%0D%0A*Do you want to work on any of my existing projects? ( I will like to hear some thoughts on Dynamism. )%0D%0A>%0D%0A%0D%0A*Casually wants to grab a coffee or talk??%0D%0A>" alt="bohorababin1@gmail.com">Mail Me🚀</a>
+- 📫 Reach out: <a href="mailto:bohorababin1@gmail.com?cc=&bcc=&subject=Let's work together.&body=*Do %20you have a *bed*" alt="bohorababin1@gmail.com">Mail Me🚀</a>
 
 - ⚡ Fun fact **I love testing code and learning new things.**
 
